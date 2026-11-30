@@ -1,0 +1,496 @@
+/* Global box-sizing so padded inputs/cards never overflow grid/flex columns */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[data-theme="high-contrast"] .glass-effect {
+  background: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+[data-theme="high-contrast"] .gradient-text {
+  background: none !important;
+  -webkit-text-fill-color: initial !important;
+  color: #000000 !important;
+}
+
+/* CSS Variables for theming */
+:root {
+  --primary-color: #6366f1;
+  --primary-dark: #4f46e5;
+  --primary-light: #a5b4fc;
+  --secondary-color: #64748b;
+  --accent-color: #f59e0b;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --error-color: #ef4444;
+  --info-color: #3b82f6;
+  --bg-color: #fafbff;
+  --bg-secondary: #f1f5ff;
+  --bg-tertiary: #e8efff;
+  --text-color: #1a1d29;
+  --text-secondary: #475569; /* stronger contrast vs light bg */
+  --text-muted: #64748b;     /* readable muted text */
+  --border-color: #e2e8f0;
+  --border-light: #f1f5f9;
+  --shadow: 0 2px 8px rgba(99, 102, 241, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(99, 102, 241, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(99, 102, 241, 0.15), 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 12px 32px rgba(99, 102, 241, 0.2), 0 6px 16px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 0 1px rgba(99, 102, 241, 0.05), 0 2px 8px rgba(99, 102, 241, 0.1);
+  --border-radius: 16px;
+  --border-radius-sm: 12px;
+  --border-radius-lg: 24px;
+  --border-radius-xl: 32px;
+  --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  --gradient-bg: linear-gradient(135deg, #fafbff 0%, #f1f5ff 50%, #e8efff 100%);
+  --gradient-card: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.7) 100%);
+  --blur-glass: blur(20px);
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  /* Inputs & Cards */
+  --input-bg: #ffffff;
+  --input-bg-focus: #ffffff;
+  --input-border: rgba(0, 0, 0, 0.15);
+  --card-hover-bg: rgba(255, 255, 255, 0.95);
+  /* Chat bubbles (if used) */
+  --chat-incoming-bg: #f1f5ff;
+  --chat-outgoing-bg: #6366f1;
+  --chat-text: #1a1d29;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+  --primary-color: #818cf8;
+  --primary-dark: #6366f1;
+  --primary-light: #a5b4fc;
+  --bg-color: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-tertiary: #334155;
+  --text-color: #f8fafc;
+  --text-secondary: #e2e8f0; /* increased contrast on dark */
+  --text-muted: #94a3b8;
+  --border-color: #334155;
+  --border-light: #475569;
+  --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+  --shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.4), 0 10px 10px -5px rgba(0, 0, 0, 0.3);
+  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --gradient-secondary: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --gradient-success: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  /* Dark theme backgrounds */
+  --gradient-bg: linear-gradient(135deg, #0f172a 0%, #111827 50%, #0b1220 100%);
+  --gradient-card: linear-gradient(135deg, rgba(17,24,39,0.85) 0%, rgba(30,41,59,0.7) 100%);
+  --input-bg: rgba(17, 24, 39, 0.9);
+  --input-bg-focus: rgba(17, 24, 39, 0.95);
+  --input-border: rgba(226, 232, 240, 0.25);
+  --card-hover-bg: rgba(17, 24, 39, 0.95);
+  --chat-incoming-bg: #1f2937;
+  --chat-outgoing-bg: #3b82f6;
+  --chat-text: #f8fafc;
+}
+
+/* High contrast theme */
+[data-theme="high-contrast"] {
+  --primary-color: #0066cc;
+  --primary-dark: #004499;
+  --primary-light: #3399ff;
+  --bg-color: #ffffff;
+  --bg-secondary: #f5f5f5;
+  --bg-tertiary: #e8e8e8;
+  --text-color: #000000;
+  --text-secondary: #333333;
+  --text-muted: #666666;
+  --border-color: #000000;
+  --border-light: #333333;
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 12px 24px rgba(0, 0, 0, 0.4);
+  /* Reduce decorative effects in high-contrast */
+  --gradient-bg: #ffffff;
+  --gradient-card: #ffffff;
+  /* Use explicit variables for inputs/cards/chat in high-contrast */
+  --input-bg: #ffffff;
+  --input-bg-focus: #ffffff;
+  --input-border: #000000;
+  --card-hover-bg: #ffffff;
+  --chat-incoming-bg: #ffffff;
+  --chat-outgoing-bg: #000000;
+  --chat-text: #000000;
+}
+
+/* High-contrast specific component overrides */
+[data-theme="high-contrast"] body::before {
+  display: none;
+}
+
+[data-theme="high-contrast"] body,
+[data-theme="high-contrast"] * {
+  font-weight: 600;
+}
+
+[data-theme="high-contrast"] h1,
+[data-theme="high-contrast"] h2,
+[data-theme="high-contrast"] h3,
+[data-theme="high-contrast"] h4,
+[data-theme="high-contrast"] h5,
+[data-theme="high-contrast"] h6 {
+  font-weight: 800;
+}
+
+[data-theme="high-contrast"] .card {
+  background: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="high-contrast"] .card::before {
+  display: none !important;
+}
+
+[data-theme="high-contrast"] .btn {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+[data-theme="high-contrast"] .btn:hover {
+  transform: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+}
+
+[data-theme="high-contrast"] .btn-secondary {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="high-contrast"] .btn:disabled {
+  background: #cccccc !important;
+  color: #666666 !important;
+  border-color: #666666 !important;
+}
+
+[data-theme="high-contrast"] .interactive-icon {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="high-contrast"] .interactive-icon:hover {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Inputs */
+[data-theme="high-contrast"] .input {
+  background: #ffffff !important;
+  border: 3px solid #000000 !important;
+  box-shadow: none !important;
+}
+
+[data-theme="high-contrast"] .input:focus {
+  border-color: #000000 !important;
+  box-shadow: none !important;
+}
+
+/* Stronger focus outlines */
+[data-theme="high-contrast"] button:focus,
+[data-theme="high-contrast"] input:focus,
+[data-theme="high-contrast"] select:focus,
+[data-theme="high-contrast"] textarea:focus {
+  outline: 3px solid #ffcc00 !important;
+  outline-offset: 3px !important;
+}
+
+/* Strong Focus Ring (applies regardless of theme if enabled) */
+[data-strong-focus="true"] :focus {
+  outline: 3px solid #ffcc00 !important;
+  outline-offset: 3px !important;
+}
+
+/* Accessibility - Large text */
+[data-large-text="true"] {
+  font-size: 1.2em;
+}
+
+[data-large-text="true"] h1 {
+  font-size: 2.5em;
+}
+
+[data-large-text="true"] h2 {
+  font-size: 2em;
+}
+
+[data-large-text="true"] h3 {
+  font-size: 1.8em;
+}
+
+[data-large-text="true"] button {
+  font-size: 1.1em;
+  padding: 12px 24px;
+}
+
+/* Import modern fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--gradient-bg);
+  color: var(--text-color);
+  transition: var(--transition);
+  min-height: 100vh;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 80%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
+              radial-gradient(circle at 40% 40%, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Common component styles */
+.card {
+  background: var(--gradient-card);
+  backdrop-filter: var(--blur-glass);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-glow);
+  padding: 32px;
+  margin-bottom: 24px;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--gradient-primary);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.card:hover::before {
+  transform: scaleX(1);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-8px) scale(1.02);
+  border-color: rgba(99, 102, 241, 0.3);
+  background: var(--card-hover-bg);
+}
+
+.card-gradient {
+  background: linear-gradient(135deg, var(--bg-color) 0%, var(--bg-secondary) 100%);
+  border: none;
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn {
+  background: var(--gradient-primary);
+  color: white;
+  border: none;
+  padding: 16px 32px;
+  border-radius: var(--border-radius-lg);
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: var(--font-display);
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-decoration: none;
+  box-shadow: var(--shadow-glow);
+  position: relative;
+  overflow: hidden;
+  letter-spacing: 0.025em;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s;
+}
+
+.btn:hover::before {
+  left: 100%;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: var(--shadow-hover);
+  filter: brightness(1.1);
+}
+
+.btn:active {
+  transform: translateY(0);
+  box-shadow: var(--shadow);
+}
+
+.btn:disabled {
+  background: var(--text-muted);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn:disabled::before {
+  display: none;
+}
+
+.btn-secondary {
+  background: var(--bg-color);
+  color: var(--text-color);
+  border: 2px solid var(--border-color);
+  box-shadow: var(--shadow);
+}
+
+.btn-secondary:hover {
+  background: var(--bg-secondary);
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.btn-large {
+  padding: 16px 32px;
+  font-size: 18px;
+  border-radius: var(--border-radius-lg);
+}
+
+.btn-gradient {
+  background: var(--gradient-secondary);
+}
+
+.btn-gradient:hover {
+  background: var(--gradient-primary);
+}
+
+.input {
+  width: 100%;
+  padding: 18px 24px;
+  border: 2px solid var(--input-border);
+  border-radius: var(--border-radius-lg);
+  font-size: 16px;
+  font-family: var(--font-display);
+  background: var(--input-bg);
+  backdrop-filter: var(--blur-glass);
+  color: var(--text-color);
+  transition: var(--transition);
+  box-shadow: var(--shadow-glow);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15), var(--shadow-lg);
+  background: var(--input-bg-focus);
+}
+
+/* Accessibility: Large Text */
+[data-large-text="true"] body {
+  font-size: 18px;
+}
+
+/* Accessibility: Strong Focus Ring */
+[data-strong-focus="true"] :focus-visible {
+  outline: 3px solid var(--primary-color) !important;
+  outline-offset: 3px;
+  box-shadow: none !important;
+}
+
+/* Accessibility: Haptic feedback simulation via subtle bump */
+@keyframes haptic-bump {
+  0% { transform: translateY(0); }
+  30% { transform: translateY(1px); }
+  60% { transform: translateY(-1px); }
+  100% { transform: translateY(0); }
+}
+
+body.haptic-light { animation: haptic-bump 120ms ease; }
+body.haptic-medium { animation: haptic-bump 220ms ease; }
+body.haptic-heavy { animation: haptic-bump 320ms ease; }
+
+.input:hover {
+  border-color: var(--primary-light);
+}
+
+.input-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* Loading spinner */
+.loading {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #fff;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Focus styles for accessibility */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}

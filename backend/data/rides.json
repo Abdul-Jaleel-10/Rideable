@@ -1,0 +1,976 @@
+[
+  {
+    "id": "84c07699-2e4b-4a14-9fbe-f3d888ab8ac6",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "V6FC+3F9, Sathyabama Campus Rd, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.872954112235027,
+        "lng": 80.2212334946785
+      }
+    },
+    "dropoffLocation": {
+      "address": "33, OMR Rd, Navalur, Tamil Nadu 600130, India",
+      "coordinates": {
+        "lat": 12.850393,
+        "lng": 80.2261266
+      }
+    },
+    "distance": 18.550316795008747,
+    "estimatedDuration": 42,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 148.40253436006998,
+      "time": 0,
+      "surge": 1,
+      "total": 198.40253436006998
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T05:08:24.557Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T05:08:24.557Z",
+    "updatedAt": "2025-09-18T05:08:30.008Z",
+    "timestamps.cancelled": "2025-09-18T05:08:30.007Z"
+  },
+  {
+    "id": "c5c5c513-2634-47e0-b52c-f096e98b1e77",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "V6CF+75Q, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.871158,
+        "lng": 80.223129
+      }
+    },
+    "dropoffLocation": {
+      "address": "33, OMR Rd, Navalur, Tamil Nadu 600130, India",
+      "coordinates": {
+        "lat": 12.850393,
+        "lng": 80.2261266
+      }
+    },
+    "distance": 6.4701441305732335,
+    "estimatedDuration": 17,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 51.76115304458587,
+      "time": 0,
+      "surge": 1,
+      "total": 101.76115304458587
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T05:16:18.771Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T05:16:18.771Z",
+    "updatedAt": "2025-09-18T05:16:23.364Z",
+    "timestamps.cancelled": "2025-09-18T05:16:23.363Z"
+  },
+  {
+    "id": "fae38737-c883-467c-98bc-8bf8ae1f27eb",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "carpool",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "Sathyabama College Road, Semmancheri, Block 2, SATHYABAMA UNIVERSITY, Campus, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.871311689802729,
+        "lng": 80.22262546794313
+      }
+    },
+    "dropoffLocation": {
+      "address": "33, OMR Rd, Navalur, Tamil Nadu 600130, India",
+      "coordinates": {
+        "lat": 12.850393,
+        "lng": 80.2261266
+      }
+    },
+    "distance": 18.250810809758548,
+    "estimatedDuration": 41,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 146.00648647806838,
+      "time": 0,
+      "surge": 1,
+      "total": 196.00648647806838
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T05:17:22.279Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T05:17:22.279Z",
+    "updatedAt": "2025-09-18T05:17:30.504Z",
+    "timestamps.cancelled": "2025-09-18T05:17:30.504Z"
+  },
+  {
+    "id": "55b926d3-3884-4206-a3ea-a1327d3bfeea",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "V6CF+75Q, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.871158,
+        "lng": 80.223129
+      }
+    },
+    "dropoffLocation": {
+      "address": "33, OMR Rd, Navalur, Tamil Nadu 600130, India",
+      "coordinates": {
+        "lat": 12.850393,
+        "lng": 80.2261266
+      }
+    },
+    "distance": 20.967044343926837,
+    "estimatedDuration": 46,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 167.7363547514147,
+      "time": 0,
+      "surge": 1,
+      "total": 217.7363547514147
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T05:21:52.110Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T05:21:52.110Z",
+    "updatedAt": "2025-09-18T05:21:56.532Z",
+    "timestamps.cancelled": "2025-09-18T05:21:56.531Z"
+  },
+  {
+    "id": "01a33763-fdd7-4e6b-a9ff-d808e385509c",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "Tambaram, Chennai, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 12.9249308,
+        "lng": 80.1000026
+      }
+    },
+    "dropoffLocation": {
+      "address": "Selaiyur, Chennai, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 12.9068283,
+        "lng": 80.14251809999999
+      }
+    },
+    "distance": 7.822262890940358,
+    "estimatedDuration": 20,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 62.578103127522866,
+      "time": 0,
+      "surge": 1,
+      "total": 112.57810312752287
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T05:27:11.446Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T05:27:11.446Z",
+    "updatedAt": "2025-09-18T05:27:26.001Z",
+    "timestamps.cancelled": "2025-09-18T05:27:26.000Z"
+  },
+  {
+    "id": "602b037c-9a78-4b68-91bd-ac65abd50b97",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "carpool",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "Tambaram, Chennai, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 12.9249308,
+        "lng": 80.1000026
+      }
+    },
+    "dropoffLocation": {
+      "address": "Jeppiaar Nagar, SH 49A, Kamaraj Nagar, Semmancheri, Chennai, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.8728809,
+        "lng": 80.2260766
+      }
+    },
+    "distance": 4.8734467560244035,
+    "estimatedDuration": 14,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 38.98757404819523,
+      "time": 0,
+      "surge": 1,
+      "total": 88.98757404819523
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T06:37:36.333Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": "2025-09-18T06:37:52.921Z"
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T06:37:36.333Z",
+    "updatedAt": "2025-09-18T06:37:52.922Z"
+  },
+  {
+    "id": "1e3d84eb-d190-4e55-b207-63233b543862",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "Block 8, SATHYABAMA UNIVERSITY, Sathyabama University Campus, Block 9, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.873446,
+        "lng": 80.219643
+      }
+    },
+    "dropoffLocation": {
+      "address": "Tambaram, Chennai, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 12.9249308,
+        "lng": 80.1000026
+      }
+    },
+    "distance": 7.61611214459771,
+    "estimatedDuration": 20,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 60.92889715678168,
+      "time": 0,
+      "surge": 1,
+      "total": 110.92889715678169
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T06:43:46.445Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": "2025-09-18T06:43:50.583Z"
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T06:43:46.445Z",
+    "updatedAt": "2025-09-18T06:43:50.584Z"
+  },
+  {
+    "id": "49a8c8f9-4800-4d6c-8867-b008fa7e67e8",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "carpool",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "V6FC+FC3, Kamaraj Nagar, Semmancheri, Chennai, Semmanjeri, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.873219,
+        "lng": 80.221219
+      }
+    },
+    "dropoffLocation": {
+      "address": "Tambaram, Chennai, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 12.9249308,
+        "lng": 80.1000026
+      }
+    },
+    "distance": 3.0520150614572596,
+    "estimatedDuration": 11,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 24.416120491658077,
+      "time": 0,
+      "surge": 1,
+      "total": 74.41612049165808
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T06:44:49.269Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": "2025-09-18T06:45:09.341Z"
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T06:44:49.269Z",
+    "updatedAt": "2025-09-18T06:45:09.342Z"
+  },
+  {
+    "id": "df474500-5f07-4269-beb6-4e9dae9f91ef",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "2655+2V9, MKN Rd, Ramapuram, Guindy, Chennai, Tamil Nadu 600032, India",
+      "coordinates": {
+        "lat": 13.0075293,
+        "lng": 80.2097364
+      }
+    },
+    "dropoffLocation": {
+      "address": "W4F9+PQ3, E Tambaram Railway Station Rd, Railway Colony, East Tambaram, Tambaram, Kamarajar Salai, Chennai, Tamil Nadu 600045, India",
+      "coordinates": {
+        "lat": 12.9242613,
+        "lng": 80.11942859999999
+      }
+    },
+    "distance": 11.917068626998443,
+    "estimatedDuration": 28,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 95.33654901598754,
+      "time": 0,
+      "surge": 1,
+      "total": 145.33654901598754
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-18T08:09:02.787Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": "2025-09-18T08:09:09.650Z"
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-18T08:09:02.787Z",
+    "updatedAt": "2025-09-18T08:09:09.651Z"
+  },
+  {
+    "id": "15f0b283-1291-48af-98f9-d9229fe5446d",
+    "userId": "2f879e1a-dcf8-4afa-b621-999a071df9aa",
+    "driverId": null,
+    "type": "normal",
+    "status": "cancelled",
+    "pickupLocation": {
+      "address": "Jeppiaar Nagar, SH 49A, Kamaraj Nagar, Semmancheri, Chennai, Tamil Nadu 600119, India",
+      "coordinates": {
+        "lat": 12.8728809,
+        "lng": 80.2260766
+      }
+    },
+    "dropoffLocation": {
+      "address": "33, OMR Rd, Navalur, Tamil Nadu 600130, India",
+      "coordinates": {
+        "lat": 12.850393,
+        "lng": 80.2261266
+      }
+    },
+    "distance": 1.1298792466131182,
+    "estimatedDuration": 7,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 9.039033972904946,
+      "time": 0,
+      "surge": 1,
+      "total": 59.039033972904946
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-25T16:21:47.730Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": "2025-09-25T16:22:06.429Z"
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-25T16:21:47.730Z",
+    "updatedAt": "2025-09-25T16:22:06.433Z"
+  },
+  {
+    "id": "b978aa5e-3fe6-474e-9179-54f9fe3354a8",
+    "userId": "07ab0532-b49e-45ab-bc98-266abc97dd5f",
+    "driverId": null,
+    "type": "carpool",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "Q4RV+F26, Ravuthar Rd, Keelavasal, S.N.M Rahman Nagar, palayam, Thanjavur, Tamil Nadu 613001, India",
+      "coordinates": {
+        "lat": 10.7911688,
+        "lng": 79.142502
+      }
+    },
+    "dropoffLocation": {
+      "address": "New Bus Stand Rd, New Housing Unit, Thanjavur, Tamil Nadu, India",
+      "coordinates": {
+        "lat": 10.7494612,
+        "lng": 79.1160464
+      }
+    },
+    "distance": 5.548762689582562,
+    "estimatedDuration": 16,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 44.39010151666049,
+      "time": 0,
+      "surge": 1,
+      "total": 94.3901015166605
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-26T02:02:04.937Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-26T02:02:04.937Z",
+    "updatedAt": "2025-09-26T02:02:04.937Z"
+  },
+  {
+    "id": "8a00b8b3-aa5b-45a3-ad5c-c8f13962573f",
+    "userId": "b34c8655-c42a-4ff5-a568-ac0e1e37e7f3",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 2.4774945397182337,
+    "estimatedDuration": 9,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 19.81995631774587,
+      "time": 0,
+      "surge": 1,
+      "total": 69.81995631774586
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-27T19:51:26.168Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-27T19:51:26.168Z",
+    "updatedAt": "2025-09-27T19:51:26.168Z"
+  },
+  {
+    "id": "19cca746-8ccb-4f75-a9bc-31c2ba870bcd",
+    "userId": "b34c8655-c42a-4ff5-a568-ac0e1e37e7f3",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 1.4410924817910011,
+    "estimatedDuration": 7,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 11.528739854328009,
+      "time": 0,
+      "surge": 1,
+      "total": 61.52873985432801
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-27T19:51:26.178Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-27T19:51:26.178Z",
+    "updatedAt": "2025-09-27T19:51:26.178Z"
+  },
+  {
+    "id": "221b732a-deaf-47ed-8996-0ea17921ac92",
+    "userId": "79408b3e-5153-4408-9f7f-53c553593efe",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 3.6094303321867107,
+    "estimatedDuration": 12,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 28.875442657493686,
+      "time": 0,
+      "surge": 1,
+      "total": 78.87544265749369
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-28T08:04:23.398Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-28T08:04:23.398Z",
+    "updatedAt": "2025-09-28T08:04:23.398Z"
+  },
+  {
+    "id": "8c59a81d-7241-4577-b960-a1fee279800e",
+    "userId": "79408b3e-5153-4408-9f7f-53c553593efe",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 3.6147164301731207,
+    "estimatedDuration": 12,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 28.917731441384966,
+      "time": 0,
+      "surge": 1,
+      "total": 78.91773144138497
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-28T08:04:23.405Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-28T08:04:23.405Z",
+    "updatedAt": "2025-09-28T08:04:23.405Z"
+  },
+  {
+    "id": "11d28d15-592e-45b5-82b6-6aadaecfe001",
+    "userId": "a45c4e3d-c93c-4931-9475-c98dabb2048b",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 7.431226344040497,
+    "estimatedDuration": 19,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 59.44981075232398,
+      "time": 0,
+      "surge": 1,
+      "total": 109.44981075232397
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-28T08:26:56.140Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-28T08:26:56.140Z",
+    "updatedAt": "2025-09-28T08:26:56.140Z"
+  },
+  {
+    "id": "e1264854-d63a-4e8b-8de1-f45b7a61c526",
+    "userId": "a45c4e3d-c93c-4931-9475-c98dabb2048b",
+    "driverId": null,
+    "type": "normal",
+    "status": "requested",
+    "pickupLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "dropoffLocation": {
+      "address": "",
+      "coordinates": {
+        "lat": 0,
+        "lng": 0
+      }
+    },
+    "distance": 17.405367506082925,
+    "estimatedDuration": 39,
+    "actualDuration": 0,
+    "fare": {
+      "base": 50,
+      "distance": 139.2429400486634,
+      "time": 0,
+      "surge": 1,
+      "total": 189.2429400486634
+    },
+    "paymentMethod": "wallet",
+    "paymentStatus": "pending",
+    "accessibilityFeatures": {
+      "wheelchairAccessible": false,
+      "womenOnly": false,
+      "largeText": false,
+      "voiceAssistance": false
+    },
+    "rating": {
+      "userRating": 0,
+      "driverRating": 0,
+      "userFeedback": "",
+      "driverFeedback": ""
+    },
+    "timestamps": {
+      "requested": "2025-09-28T08:26:56.148Z",
+      "accepted": null,
+      "arrived": null,
+      "started": null,
+      "completed": null,
+      "cancelled": null
+    },
+    "sosTriggered": false,
+    "emergencyContacts": [],
+    "createdAt": "2025-09-28T08:26:56.148Z",
+    "updatedAt": "2025-09-28T08:26:56.148Z"
+  }
+]
